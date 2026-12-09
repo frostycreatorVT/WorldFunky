@@ -1,0 +1,9 @@
+export/
+.haxelib/
+crash/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log

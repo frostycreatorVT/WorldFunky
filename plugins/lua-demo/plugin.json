@@ -1,0 +1,12 @@
+{
+	"id": "world_funky_lua_demo",
+	"name": "Lua Motion Demo",
+	"description": "Example Lua plugin demonstrating custom editor hooks.",
+	"author": "Frosty",
+	"version": "1.0.0",
+	"script": "demo.lua",
+	"enabled": false,
+	"effectPresets": ["Retro Scanlines"],
+	"arrowPresets": ["Moonwalk"],
+	"buttons": []
+}

@@ -1,0 +1,19 @@
+{
+	"id": "world_funky_examples",
+	"name": "World Funky Examples",
+	"description": "Example Effects Zone and Arrow Motion presets.",
+	"author": "Frosty",
+	"version": "1.0.0",
+	"script": "example.hx",
+	"enabled": true,
+	"effectPresets": ["Sunset Bloom", "Glitch Burst"],
+	"arrowPresets": ["Spiral", "Cross Swap"],
+	"buttons": [
+		{
+			"id": "example_effect",
+			"label": "Example Effect",
+			"editor": "charting",
+			"function": "onButton"
+		}
+	]
+}
